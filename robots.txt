@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scout-kakhulu-site.pages.dev/sitemap.xml
