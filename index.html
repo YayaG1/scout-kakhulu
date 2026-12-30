@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Discover More | Scout Kakhulu</title>
+
+  <meta name="description" content="Scout Kakhulu — useful finds, practical guides and everyday product discoveries.">
+
+  <meta name="p:domain_verify" content="392d4798d1b15c03715dac6f6b1eb0a5">
+
+  <style>
+    :root {
+      --black: #0d0d0d;
+      --black-soft: #171717;
+      --cream: #f6f0e4;
+      --paper: #fffdf8;
+      --gold: #c9a227;
+      --gold-dark: #9e7917;
+      --ink: #191919;
+      --muted: #6d685f;
+      --line: #dfd2b5;
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(92%, var(--max-width));
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--black);
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      color: var(--paper);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 25px;
+      font-weight: bold;
+      letter-spacing: .3px;
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      color: var(--paper);
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, #3b321b 0, transparent 35%),
+        linear-gradient(135deg, #0d0d0d, #242018);
+      color: var(--paper);
+      padding: 100px 0 105px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.2;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin: 18px 0;
+      font-size: clamp(46px, 8vw, 76px);
+      font-weight: normal;
+    }
+
+    .hero-copy {
+      max-width: 650px;
+      color: #e2ddd2;
+      font-size: 18px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 23px;
+      border: 1px solid var(--gold);
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .button-primary {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    .button-primary:hover {
+      background: #e0bd50;
+    }
+
+    .button-outline {
+      color: var(--paper);
+    }
+
+    .button-outline:hover {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      max-width: 650px;
+      margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+      margin: 8px 0 12px;
+      font-size: clamp(30px, 5vw, 42px);
+      font-weight: normal;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .category-grid,
+    .feature-grid,
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .category-card,
+    .feature-card,
+    .collection-card {
+      display: block;
+      padding: 27px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: 0 5px 18px rgba(0,0,0,.035);
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .category-card:hover,
+    .feature-card:hover,
+    .collection-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    }
+
+    .category-card h3,
+    .feature-card h3,
+    .collection-card h3 {
+      margin: 0 0 10px;
+      font-size: 23px;
+    }
+
+    .category-card p,
+    .feature-card p,
+    .collection-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card-link {
+      display: inline-block;
+      margin-top: 18px;
+      color: var(--gold-dark);
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .featured {
+      background: var(--paper);
+    }
+
+    .values {
+      background: var(--black-soft);
+      color: var(--paper);
+    }
+
+    .values .section-heading p {
+      color: #c9c2b5;
+    }
+
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .value-item {
+      padding: 25px;
+      border-left: 3px solid var(--gold);
+      background: #202020;
+    }
+
+    .value-item h3 {
+      margin: 0 0 8px;
+      color: var(--gold);
+      font-size: 22px;
+    }
+
+    .value-item p {
+      margin: 0;
+      color: #d4cec3;
+    }
+
+    .collection-card {
+      background: #fdfaf3;
+    }
+
+    .collection-count {
+      display: block;
+      margin-top: 12px;
+      color: var(--gold-dark);
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .closing {
+      padding: 65px 0;
+      text-align: center;
+      background: #e9dfcc;
+    }
+
+    .closing h2 {
+      margin: 0 0 12px;
+      font-size: 34px;
+      font-weight: normal;
+    }
+
+    .closing p {
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 45px 0 25px;
+      background: var(--black);
+      color: #e6e0d5;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding-bottom: 30px;
+    }
+
+    .footer-brand {
+      max-width: 360px;
+    }
+
+    .footer-brand h2 {
+      margin: 0 0 8px;
+      color: var(--paper);
+      font-size: 25px;
+    }
+
+    .footer-brand h2 span {
+      color: var(--gold);
+    }
+
+    .footer-brand p {
+      color: #bcb5a8;
+      font-size: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-content: flex-start;
+      font-size: 13px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .copyright {
+      padding-top: 20px;
+      border-top: 1px solid #39352e;
+      color: #aaa397;
+      font-size: 12px;
+    }
+
+    @media (max-width: 760px) {
+      .nav {
+        padding: 15px 0;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .nav-links {
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .category-grid,
+      .feature-grid,
+      .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 520px) {
+      .category-grid,
+      .feature-grid,
+      .collection-grid,
+      .value-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+
+      .hero-copy {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">Scout <span>Kakhulu</span></a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Discover</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+        <a href="disclosure.html">Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Useful finds · everyday solutions</div>
+
+        <h1>Discover More.</h1>
+
+        <p class="hero-copy">
+          Scout Kakhulu helps you discover clever products, practical
+          organization ideas and useful everyday finds — without making
+          the experience feel like a catalog.
+        </p>
+
+        <div class="buttons">
+          <a class="button button-primary" href="articles.html">
+            Explore our guides
+          </a>
+
+          <a class="button button-outline" href="#discover">
+            Browse categories
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="discover">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Explore</div>
+          <h2>Find something useful.</h2>
+          <p>
+            Practical ideas and thoughtful discoveries for the spaces,
+            routines and journeys that make up everyday life.
+          </p>
+        </div>
+
+        <div class="category-grid">
+
+          <a class="category-card" href="articles.html#kitchen">
+            <h3>Kitchen</h3>
+            <p>
+              Kitchen gadgets, clever storage, cooking tools and
+              practical upgrades.
+            </p>
+            <span class="card-link">Explore kitchen guides →</span>
+          </a>
+
+          <a class="category-card" href="articles.html#home">
+            <h3>Home</h3>
+            <p>
+              Storage, cleaning and everyday home essentials
+              that make life simpler.
+            </p>
+            <span class="card-link">Explore home guides →</span>
+          </a>
+
+          <a class="category-card" href="articles.html#lifestyle">
+            <h3>Lifestyle</h3>
+            <p>
+              Useful discoveries for your car, office and
+              everyday routines.
+            </p>
+            <span class="card-link">Explore lifestyle guides →</span>
+          </a>
+
+          <a class="category-card" href="articles.html#travel">
+            <h3>Travel</h3>
+            <p>
+              Travel essentials and organization ideas for
+              smoother journeys.
+            </p>
+            <span class="card-link">Explore travel guides →</span>
+          </a>
+
+          <a class="category-card" href="articles.html#pets">
+            <h3>Pets</h3>
+            <p>
+              Practical pet essentials and useful ideas
+              for everyday care.
+            </p>
+            <span class="card-link">Explore pet guides →</span>
+          </a>
+
+          <a class="category-card" href="articles.html">
+            <h3>All Guides</h3>
+            <p>
+              Browse the Scout Kakhulu collection of
+              practical product discoveries.
+            </p>
+            <span class="card-link">Browse all articles →</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="featured">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Featured discoveries</div>
+          <h2>Ideas worth exploring.</h2>
+          <p>
+            Start with practical guides designed to help you
+            discover useful solutions.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+
+          <a class="feature-card" href="articles.html#kitchen">
+            <h3>Kitchen Organization Guides</h3>
+            <p>
+              Discover useful ways to organize cabinets,
+              drawers and everyday kitchen essentials.
+            </p>
+            <span class="card-link">Explore guides →</span>
+          </a>
+
+          <a class="feature-card" href="home-organization-ideas.html">
+            <h3>Smart Ideas for a More Organized Home</h3>
+            <p>
+              Practical storage and organization ideas
+              for making better use of your space.
+            </p>
+            <span class="card-link">Read the guide →</span>
+          </a>
+
+          <a class="feature-card" href="small-space-storage-ideas.html">
+            <h3>Useful Discoveries Worth Knowing About</h3>
+            <p>
+              Explore clever everyday finds and
+              small-space solutions.
+            </p>
+            <span class="card-link">Discover more →</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="values">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">The Scout Kakhulu approach</div>
+          <h2>Discovery with a practical purpose.</h2>
+          <p>
+            We focus on usefulness, clarity and everyday value
+            rather than products that simply look impressive.
+          </p>
+        </div>
+
+        <div class="value-grid">
+
+          <div class="value-item">
+            <h3>Useful over flashy.</h3>
+            <p>
+              We look for products and ideas that solve
+              everyday problems and serve a clear purpose.
+            </p>
+          </div>
+
+          <div class="value-item">
+            <h3>Practical first.</h3>
+            <p>
+              Our guides focus on how things can help,
+              what to consider and where they may fit.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Explore collections</div>
+          <h2>Discover by interest.</h2>
+          <p>
+            Browse collections of useful finds and practical
+            ideas across different parts of everyday life.
+          </p>
+        </div>
+
+        <div class="collection-grid">
+
+          <a class="collection-card" href="articles.html#car">
+            <h3>Car Accessories</h3>
+            <p>Useful finds for a more organized and practical car.</p>
+            <span class="collection-count">18 Guides</span>
+          </a>
+
+          <a class="collection-card" href="articles.html#bedroom">
+            <h3>Bedroom Organization</h3>
+            <p>Storage and organization ideas for everyday spaces.</p>
+            <span class="collection-count">6 Guides</span>
+          </a>
+
+          <a class="collection-card" href="articles.html#garden">
+            <h3>Garden & Outdoor Finds</h3>
+            <p>Practical tools and useful outdoor discoveries.</p>
+            <span class="collection-count">5 Guides</span>
+          </a>
+
+          <a class="collection-card" href="articles.html#office">
+            <h3>Office & Desk Essentials</h3>
+            <p>Ideas for a more organized and comfortable workspace.</p>
+            <span class="collection-count">6 Guides</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="container">
+        <h2>Useful finds. Better choices.</h2>
+        <p>Practical product discovery for everyday life.</p>
+        <a class="button button-primary" href="articles.html">
+          Browse all guides
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <h2>Scout <span>Kakhulu</span></h2>
+          <p>
+            Useful finds. Better choices. Discover More.
+            Practical product discovery for everyday life.
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="about.html">About</a>
+          <a href="disclosure.html">Affiliate Disclosure</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+      </div>
+
+      <div class="copyright">
+        © 2026 Scout Kakhulu. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
